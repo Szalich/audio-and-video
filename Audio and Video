@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Audio and Video Lab</title>
+</head>
+<body>
+<section>
+  <h1>Bereket tesfaye</h1>
+  <h2>eruk eruk</h2>
+  <video controls width="500" poster="https://img.youtube.com/vi/cJY5nLP-3UI/maxresdefault.jpg">
+    <source src="YOUR_VIDEO_FILE.mp4" type="video/mp4">
+    Your browser does not support the video element.
+</video>
+
+  </section>
+  <section>
+<h2>Audio</h2>
+<audio controls>
+    <source src="YOUR_AUDIO_FILE.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+    </section>
+</body>
+</html>
